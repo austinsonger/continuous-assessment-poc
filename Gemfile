@@ -57,7 +57,7 @@ gem "sidekiq", "~> 7.2"
 
 gem "pundit", "~> 2.3"
 gem "devise", "~> 4.9"
-gem "faraday", "~> 2.12"
+gem "faraday", "~> 2.14"
 gem "faraday-typhoeus", "~> 1.1"
 
 group :development, :test do
