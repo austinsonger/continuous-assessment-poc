@@ -56,7 +56,7 @@ gem "secure_headers", "~> 6.3"
 gem "sidekiq", "~> 7.2"
 
 gem "pundit", "~> 2.3"
-gem "devise", "~> 4.9"
+gem "devise", "~> 5.0"
 gem "faraday", "~> 2.12"
 gem "faraday-typhoeus", "~> 1.1"
 
